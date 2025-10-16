@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+            background-image: url(istockphoto-1645930993-612x612.jpg);
+            width: 100%;
+            height: 300px;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-blend-mode: overlay;
+            position: fixed;
+
+
+        }
+
+        .boxhead {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .box {
+            width: 300px;
+            height: 450px;
+            border: none;
+            background-color: rgba(179, 128, 230, 0.279);
+            border-radius: 15px;
+            box-sizing: content-box;
+            box-shadow: 0px 5px 10px;
+        }
+
+        .words p {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: -10px;
+            text-align: center;
+            margin-top: 40px;
+            color: white;
+        }
+
+        .words {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .words input {
+            width: 210px;
+            height: 35px;
+            border-radius: 10px;
+            background-color: rgba(190, 147, 231, 0.578);
+            border: none;
+            padding: 0px 10px;
+        }
+
+
+
+        .words button {
+            width: 230px;
+            height: 35px;
+            border-radius: 10px;
+            background-color: rgb(144, 32, 248);
+            color: white;
+            border: none;
+            transition: 2s;
+            box-shadow: 0px 0px 5px black;
+            
+            
+            
+        }
+        .words button:hover{
+            width: 230px;
+            height: 35px;
+            border-radius: 10px;
+            background-color: rgb(13, 3, 23);
+            color: white;
+            border: none;
+        }
+
+        .endword{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: small;
+        }
+
+        .endword button{
+            width: 60px;
+            height: 20px;
+            border: none;
+            color: rgb(255, 255, 255);
+            background-color: rgba(255, 255, 255, 0);
+            border-radius: 5px;
+        }
+
+        input::placeholder{
+            color: white;
+        }
+
+        .startbar{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 0px;
+            
+        }
+
+        .start-box{
+            display: flex;
+            width: 100%;
+            height:90px;
+            background-color: rgba(20, 4, 27, 0.527);
+            border-radius: 10px 10px;
+            justify-content: space-between;
+            padding: 0px 30px;
+            box-shadow: 0px 0px 10px rgba(221, 160, 221, 0.651);
+            
+        }
+
+        .nav-link{
+            display: flex;
+            justify-content: space-around;
+            align-items: end;
+            color: white;
+            width: 50%;
+            transition: 1s;
+        }
+        .nav-link:hover{
+            display: flex;
+            justify-content: space-around;
+            align-items: end;
+            color: rgb(135, 17, 171);
+            width: 50%;
+            transition: 1s;
+            text-decoration: underline white;
+        }
+
+
+
+        
+    </style>
+</head>
+
+<body>
+    <div class="startbar">
+        <div class="start-box">
+            <img src="PAVEWAY.png" alt="" width="200px">
+            <div class="nav-link">
+                <p>Home</p>
+                <p>About us</p>
+                <p>Our Packages</p>
+                <p>Our Services</p>
+            </div>
+        </div>
+    </div>
+    <div class="boxhead">
+        <div class="box">
+            <div class="words">
+                <p>Sign Up</p>
+                <input type="text" placeholder="Username">
+                <input type="email" placeholder="Email">
+                <input type="number" placeholder="Phone Number">
+                <input type="password" placeholder="Password">
+                <button>Register</button>
+            </div>
+            <div  class="endword">
+                <p>Already have an account? <span><button>Sign up</button></span></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
